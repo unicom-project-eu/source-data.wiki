@@ -6,7 +6,7 @@
 * Estonia (34 medicinal products; some have been added to the IG)
 * single entries from AT (1 product, full DADI data), UK (4 products), FI (1 product), PT (1 product). 
 
-**2) Database 6.1 ** 
+**2) Database 6.1** 
 
 * Italy (5388 packages; included in Excel data)
 * Belgium (33 packages; included in Excel data)
