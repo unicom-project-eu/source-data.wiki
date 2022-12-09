@@ -20,7 +20,7 @@
 
 **4) Other or Unknown**
 * Norway (xls not found, but should be somewhere)
-* _Norway FHIR API_
+* _Norway [SAFEST FHIR API](https://simplifier.net/guide/SAFEST-implementation-guide/SAFEST-implementation-guide-L1/FHIR-API.page.md?version=current)_
 * Austria provides FHIR data directly to the NCP (ELGA, [ASP Liste](https://wiki.hl7.at/index.php?title=ASP_Liste) since March 2023)
 * Finland provides data directly to the NCP (_? fact check needed_)  
 
