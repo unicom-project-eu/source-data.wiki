@@ -2,19 +2,31 @@
 # Data
 ## Data sources:
 **1) UFIS** (handmade xml in FHIR format):
-* Sweden
-* Estonia  
+* Sweden (268 medicinal products; there should be some more xml-s in the NCA that were not uploaded tp UFIS)
+* Estonia (34 medicinal products; some have been added to the IG)
+* single entries from AT (1 product, full DADI data), UK (4 products), FI (1 product), PT (1 product). 
 
-**2) Excel/CSV**
-* Portugal
-* Greece
-* Italy
-* Finland
-* Belgium  
+**2) Database 6.1 ** 
 
-**3) Unknown**
-* Norway (xls not found; but there is a FHIR API)
+* Italy (5388 packages; included in Excel data)
+* Belgium (33 packages; included in Excel data)
 
+**3) Excel/CSV**
+* Portugal (1214 medicinal products; 1636 packages)
+* Greece (239 of [_not sure_])
+* Italy (9966 of [_not sure_])
+* Finland (5702 packages, without actual package data)
+* Belgium (33 packages) 
+
+**4) Other or Unknown**
+* Norway (xls not found, but should be somewhere)
+_* Norway FHIR API_
+* Austria provides FHIR data directly to the NCP (ELGA)
+* Finland provides data directly to the NCP (_? fact check needed_)  
+
+## Data Quality (IDMP compatibility)  
+
+* ...
 
 # Use of Data
 ## Countries eHDSI/UNICOM piloting
