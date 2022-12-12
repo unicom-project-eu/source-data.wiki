@@ -34,7 +34,7 @@
 **Countries piloting under eHDSI/UNICOM:**
 - Finland (also in WP4). Local NCP solution.
 - Portugal (also in WP4). Local NCP solution. 
-- Italy (Lombardy). Using DB 6.1 for start.
+- Italy. Local proprietary db.
 
 **Countries probably piloting under eHDSI/UNICOM:**
 - Greece
