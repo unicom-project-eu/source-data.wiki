@@ -32,13 +32,13 @@
 ## Countries eHDSI/UNICOM piloting
 
 **Countries piloting under eHDSI/UNICOM:**
-- Finland (also in WP4)
-- Portugal (also in WP4)
-- Italy (Lombardy)  
+- Finland (also in WP4). Local NCP solution.
+- Portugal (also in WP4). Local NCP solution. 
+- Italy (Lombardy). Using DB 6.1 for start.
 
 **Countries probably piloting under eHDSI/UNICOM:**
 - Greece
-- Austria (also in WP4)  
+- Austria (also in WP4). Local NCP solution. 
 
 **Possible other candidates:**
 - Sweden
