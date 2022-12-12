@@ -47,4 +47,15 @@
 (Full table from Anderson with distinction between PS and eP/eD and wave numbers)
 
 ## List of Deliverables/Tasks
+- T8.1 Link between IDMP (PHPID-SET L4) and international drug classifications. Data from a reasonable number of countries, good quality data needed.
+- T8.2 (IDMP and Big Data) also a broad collection of countries for the 4S would be needed. It will be used for Cross national comparison of the therapeutic arsenal (diversity of MP, MPP and PHP). and for a pharmaco-epi study on diclofenac cardiovascular safety (depending on the type of salt) in CONCEPTION databases
+- T8.3 patient facing APP with IT, GR, US, and we have done the necessary effort to collect drug data for full batches of products for 4 substances (minimal data set 4S4C).  Here we have to work with the quality of the data as it is, and be prepared to do a lot of manual work to bring it up to sufficient level of matury. 
 
+- T6.2 Substitution component (all PPL, at least 2 countries)
+
+Not in DoA:
+PHPID creation 
+
+Related:
+D4.12 : Prototype presentation of ISO IDMP compliant datafeeds to eHealth consumers [42]
+D4.14 Delivery of selected ISO IDMP medicinal product data for cross-border pilots
