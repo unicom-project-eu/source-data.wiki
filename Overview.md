@@ -13,8 +13,8 @@
 
 **3) Excel/CSV**
 * Portugal (1214 medicinal products; 1636 packages)
-* Greece (239 of [_not sure_])
-* Italy (9966 of [_not sure_])
+* Greece (239 of packages?)
+* Italy (9966 of packages?)
 * Finland (5702 packages)
 * Belgium (33 packages) 
 
@@ -28,6 +28,7 @@
 
 ### Existing data 
 **NB! Estimation based on the export file, not the source system!**
+**This will be in a table format and more detailed**
 * UFIS (EE, SE). Very high IDMP compatibility; fully structured; SPOR codes; reference strength (and substance); manual submission (=> sporadic errors).
 * Portugal. Very high IDMP compatiblity; fully structured; SPOR codes; manual/automatic (not sure).
 * Finland. Weak/medium IDMP compatibility; mostly structured; reference strength mostly present (no substance); SPOR and EDQM codes; automatic.
@@ -58,7 +59,7 @@
 * D8.5 Patient-Facing App Ecosystem and Repository of Reusable Components (M42)
 * D8.6 Demonstration of Patient Empowerment App (M47)
 
-- D6.2 Substitution component (all PPL, at least 2 countries)
+- D6.2 Substitution component (all PPL, starting from 4 substances, at least 2 countries)
 
 - D9.3 Specification(s) and delivery technology for IDMP data delivery from NCA to MPD
 
