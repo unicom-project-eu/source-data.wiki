@@ -15,7 +15,7 @@
 * Portugal (1214 medicinal products; 1636 packages)
 * Greece (239 of [_not sure_])
 * Italy (9966 of [_not sure_])
-* Finland (5702 packages, without actual package data)
+* Finland (5702 packages)
 * Belgium (33 packages) 
 
 **4) Other or Unknown**
@@ -26,7 +26,12 @@
 
 ## Data Quality (IDMP compatibility)  
 
-* ...
+### Existing data 
+**NB! Estimation based on the export file, not the source system!**
+* UFIS (EE, SE). Very high IDMP compatibility; fully structured; SPOR codes; reference strength (and substance); manual submission (=> sporadic errors).
+* Portugal. Very high IDMP compatiblity; fully structured; SPOR codes; manual/automatic (not sure).
+* Finland. Weak/medium IDMP compatibility; mostly structured; reference strength mostly present (no substance); SPOR and EDQM codes; automatic.
+* 
 
 # Use of Data
 ## Countries eHDSI/UNICOM piloting
