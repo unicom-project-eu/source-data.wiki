@@ -42,8 +42,8 @@
 ## Countries eHDSI/UNICOM piloting
 
 **Countries piloting under eHDSI/UNICOM:**
-- Finland (also in WP4). Local NCP solution.
-- Portugal (also in WP4). Local NCP solution. 
+- Finland (also in WP4). Local NCP db solution.
+- Portugal (also in WP4). Local NCP db solution. 
 - Italy. Local proprietary db.
 
 **Countries probably piloting under eHDSI/UNICOM:**
@@ -51,15 +51,15 @@
 - Austria (also in WP4). Local NCP solution. 
 
 **Possible other candidates:**
-- Sweden
-- Ireland  
+- Sweden (also in WP4)
+- Ireland (also in WP4) 
 
 (Full table from Anderson with distinction between PS and eP/eD and wave numbers)
 
 ## List of Deliverables/Tasks
 - T8.1 Link between IDMP (PHPID-SET L4) and international drug classifications. Data from a reasonable number of countries, good quality data needed.
 - T8.2 (IDMP and Big Data) also a broad collection of countries for the 4S would be needed. It will be used for Cross national comparison of the therapeutic arsenal (diversity of MP, MPP and PHP). and for a pharmaco-epi study on diclofenac cardiovascular safety (depending on the type of salt) in CONCEPTION databases
-- T8.3 patient facing APP with IT, GR, US, and we have done the necessary effort to collect drug data for full batches of products for 4 substances (minimal data set 4S4C).  Here we have to work with the quality of the data as it is, and be prepared to do a lot of manual work to bring it up to sufficient level of matury. 
+- T8.3 patient facing APP with IT, GR, US, and we have done the necessary effort to collect drug data for full batches of products for 4 substances (minimal data set 4S4C).  Here we have to work with the quality of the data as it is, and be prepared to do a lot of manual work to bring it up to sufficient level of maturity. 
 * D8.5 Patient-Facing App Ecosystem and Repository of Reusable Components (M42)
 * D8.6 Demonstration of Patient Empowerment App (M47)
 
