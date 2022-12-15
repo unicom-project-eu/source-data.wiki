@@ -30,14 +30,13 @@
 ### Existing data 
 **NB! Estimation based on the export file, not the source system!**
 **This will be in a table format and more detailed**
-* UFIS (EE, SE). Very high IDMP compatibility; fully structured; SPOR codes; reference strength (and substance); manual submission (=> sporadic errors).
-* DB6.1. Basice IDMP compatibility, some technical import errors (will be fixed), end result dependant on source data quality.  
+* UFIS (Estonia, Sweden). Very high IDMP compatibility; fully structured; SPOR codes; reference strength (and substance); manual submission (=> sporadic errors).
+* DB6.1. Basic IDMP compatibility, some technical import errors (will be fixed), end result dependant on source data quality.  
 
 * Portugal. Very high IDMP compatiblity; fully structured; SPOR codes; manual/automatic (not sure).
 * Finland. Weak/medium IDMP compatibility; mostly structured; reference strength mostly present (no substance); SPOR and EDQM codes; automatic.
-* 
-
-
+* Greece. Need to see the new file to estimate.
+* Italy. Medium IDMP compoatibility; mostly structured; strength and reference strength are the same, but different substance; EDQM codes. Data incomplete for liquids and complex packaging.
 
 # Use of Data
 ## Countries eHDSI/UNICOM piloting
