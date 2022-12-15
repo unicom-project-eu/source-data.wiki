@@ -23,6 +23,7 @@
 * _Norway [SAFEST FHIR API](https://simplifier.net/guide/SAFEST-implementation-guide/SAFEST-implementation-guide-L1/FHIR-API.page.md?version=current)_ More or less ISO IDMP compatible output.
 * Austria provides FHIR data directly to the NCP (ELGA, [ASP Liste](https://wiki.hl7.at/index.php?title=ASP_Liste) starting ~March 2023)
 * Finland provides data directly to the NCP
+* US - unknown (should be xls somewhere?)
 
 ## Data Quality (IDMP compatibility)  
 
