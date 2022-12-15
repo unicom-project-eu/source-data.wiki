@@ -19,8 +19,8 @@
 * Belgium (33 packages) 
 
 **4) Other or Unknown**
-* Norway (xls not found, but should be somewhere)
-* _Norway [SAFEST FHIR API](https://simplifier.net/guide/SAFEST-implementation-guide/SAFEST-implementation-guide-L1/FHIR-API.page.md?version=current)_
+* Norway (xls not found, but should be somewhere. Export from legacy database. Manually enhanced, PhPIDs added)
+* _Norway [SAFEST FHIR API](https://simplifier.net/guide/SAFEST-implementation-guide/SAFEST-implementation-guide-L1/FHIR-API.page.md?version=current)_ More or less ISO IDMP compatible output.
 * Austria provides FHIR data directly to the NCP (ELGA, [ASP Liste](https://wiki.hl7.at/index.php?title=ASP_Liste) starting ~March 2023)
 * Finland provides data directly to the NCP
 
