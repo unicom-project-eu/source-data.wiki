@@ -13,7 +13,7 @@
 
 **3) Excel/CSV**
 * Portugal (1214 medicinal products; 1636 packages)
-* Greece (239 of packages?). There should be an updated version somewhere.
+* Greece (239 of packages). Newest version unchecked.
 * Italy (9966 of packages?)
 * Finland (5702 packages)
 * Belgium (33 packages) 
