@@ -73,7 +73,7 @@ However, prelimenary results:
 
 - D6.2 Substitution component (all PPL, starting from 4 substances, at least 2 countries)
 
-- D9.3 Specification(s) and delivery technology for IDMP data delivery from NCA to MPD
+- D9.3 Specification(s) and delivery technology for IDMP data delivery from NCA to MPD (data requirements to be discussed)
 
 Not in DoA:
 PHPID creation 
