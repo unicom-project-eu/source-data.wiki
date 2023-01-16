@@ -11,18 +11,20 @@
 * Italy (5388 packages; included in Excel data)
 * Belgium (33 packages; included in Excel data)
 
+
 **3) Excel/CSV ([link](https://github.com/unicom-project-eu/source-data/tree/main/Data%20As%20Is))**
 * Portugal (1214 medicinal products; 1636 packages). The winner of the prettiest Excel contest. See progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/82).
-* Estonia (new data, see progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/67)).
-
-**The following Excels are not considered final by WP8:**
-* Greece (239 of packages). Newest version unchecked.
-* Italy (9966 of packages?). See progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/77).
 * Finland (5702 packages)
+* Estonia (new data, see progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/67)).
+* Italy (9966 of packages?). See progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/77).
+
+**The following Excels are for 4 substances, manual cleansing by WP8:**
+* Greece (239 of packages)
 * Belgium (33 packages) 
+* Italy (subset of the big Excel, ca 250)
+* Norway (xls should be somewhere. Export from legacy database)
 
 **4) Other or Unknown**
-* Norway (xls should be somewhere. Export from legacy database. Manually enhanced, PhPIDs added)
 * Norway [SAFEST FHIR API](https://simplifier.net/guide/SAFEST-implementation-guide/SAFEST-implementation-guide-L1/FHIR-API.page.md?version=current)_ More or less ISO IDMP compatible output.
 * Austria provides FHIR data directly to the NCP (ELGA, [ASP Liste](https://wiki.hl7.at/index.php?title=ASP_Liste) starting ~March 2023)
 * Finland provides data directly to the NCP
