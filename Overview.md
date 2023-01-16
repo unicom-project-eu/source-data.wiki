@@ -30,8 +30,7 @@
 
 ## Data Quality (IDMP compatibility)  
 
-Quality of data is validated by [UNICOM FHIR Implementation Guide](https://build.fhir.org/ig/hl7-eu/unicom-ig/branches/mpd-r4b/regulatory.html), which based on EMA IG. 
-Please see the IG section [Known Issues](https://build.fhir.org/ig/hl7-eu/unicom-ig/branches/mpd-r4b/issues.html). 
+Quality of data is validated by [UNICOM FHIR Implementation Guide](https://build.fhir.org/ig/hl7-eu/unicom-ig/branches/mpd-r4b/regulatory.html), which is based on EMA IG. Please see the IG section [Known Issues](https://build.fhir.org/ig/hl7-eu/unicom-ig/branches/mpd-r4b/issues.html) for technical considerations. 
 
 ### Existing data 
 **NB! Estimation based on the export file, not the source system!**
