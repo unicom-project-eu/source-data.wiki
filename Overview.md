@@ -12,7 +12,7 @@
 * Belgium (33 packages; included in Excel data)
 
 **3) Excel/CSV ([link](https://github.com/unicom-project-eu/source-data/tree/main/Data%20As%20Is))**
-* Portugal (1214 medicinal products; 1636 packages). See progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/82).
+* Portugal (1214 medicinal products; 1636 packages). The winner of the prettiest Excel contest. See progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/82).
 * Estonia (new data, see progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/67)).
 
 **The following Excels are not considered final by WP8:**
