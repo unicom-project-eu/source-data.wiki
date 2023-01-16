@@ -30,6 +30,9 @@
 
 ## Data Quality (IDMP compatibility)  
 
+Quality of data is validated by [UNICOM FHIR Implementation Guide](https://build.fhir.org/ig/hl7-eu/unicom-ig/branches/mpd-r4b/regulatory.html), which based on EMA IG. 
+Please see the IG section [Known Issues](https://build.fhir.org/ig/hl7-eu/unicom-ig/branches/mpd-r4b/issues.html). 
+
 ### Existing data 
 **NB! Estimation based on the export file, not the source system!**
 There is no good way to estimate the IDMP-readiness of the data before importing it seeing if all the links add up to good-quality IDMP-data. Certain shortcomings are easy to overcome with technical solutions. Some other problems are impossible to detect without manual validation. It would be fair and more useful to rate the quality of data at the destination system.  
