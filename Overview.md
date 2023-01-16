@@ -21,7 +21,7 @@
 **The following Excels are for 4 substances, manual cleansing by WP8:**
 * Greece (239 of packages)
 * Belgium (33 packages) 
-* Italy (subset of the big Excel, ca 250)
+* Finland
 * Norway (xls should be somewhere. Export from legacy database)
 
 **4) Other or Unknown**
