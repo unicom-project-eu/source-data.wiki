@@ -1,26 +1,29 @@
 
 # Data December 2022
 ## Data sources:
-**1) UFIS** (handmade xml in FHIR format):
-* Sweden (268 medicinal products; there should be some more xml-s in the NCA that were not uploaded tp UFIS)
-* Estonia (34 medicinal products; some have been added to the IG)
+**1) UFIS** (handmade xml in FHIR format, [UFIS](https://ufisbrowse20220824144527.azurewebsites.net/); [extracted data](https://github.com/unicom-project-eu/source-data/tree/main/ufis/extracted)):
+* Sweden (268 medicinal products; there should be some more xml-s in the NCA that were not uploaded to UFIS)
+* Estonia (34 medicinal products)
 * single entries from AT (1 product, full DADI data), UK (4 products), FI (1 product), PT (1 product). 
 
-**2) Database 6.1** 
+**2) Database 6.1 ([link](https://unicom.datawizard.it/fhir/swagger-ui/))** 
 
 * Italy (5388 packages; included in Excel data)
 * Belgium (33 packages; included in Excel data)
 
-**3) Excel/CSV**
-* Portugal (1214 medicinal products; 1636 packages)
+**3) Excel/CSV ([link](https://github.com/unicom-project-eu/source-data/tree/main/Data%20As%20Is))**
+* Portugal (1214 medicinal products; 1636 packages). See progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/82).
+* Estonia (new data, see progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/67)).
+
+**The following Excels are not considered final by WP8:**
 * Greece (239 of packages). Newest version unchecked.
-* Italy (9966 of packages?)
+* Italy (9966 of packages?). See progress in UNICOM IG [issue](https://github.com/hl7-eu/unicom-ig/issues/77).
 * Finland (5702 packages)
 * Belgium (33 packages) 
 
 **4) Other or Unknown**
-* Norway (xls not found, but should be somewhere. Export from legacy database. Manually enhanced, PhPIDs added)
-* _Norway [SAFEST FHIR API](https://simplifier.net/guide/SAFEST-implementation-guide/SAFEST-implementation-guide-L1/FHIR-API.page.md?version=current)_ More or less ISO IDMP compatible output.
+* Norway (xls should be somewhere. Export from legacy database. Manually enhanced, PhPIDs added)
+* Norway [SAFEST FHIR API](https://simplifier.net/guide/SAFEST-implementation-guide/SAFEST-implementation-guide-L1/FHIR-API.page.md?version=current)_ More or less ISO IDMP compatible output.
 * Austria provides FHIR data directly to the NCP (ELGA, [ASP Liste](https://wiki.hl7.at/index.php?title=ASP_Liste) starting ~March 2023)
 * Finland provides data directly to the NCP
 * US - unknown (should be xls somewhere?)
@@ -29,9 +32,12 @@
 
 ### Existing data 
 **NB! Estimation based on the export file, not the source system!**
-**This will be in a table format and more detailed**
+There is no good way to estimate the IDMP-readiness of the data before importing it seeing if all the links add up to good-quality IDMP-data. Certain shortcomings are easy to overcome with technical solutions. Some other problems are impossible to detect without manual validation. It would be fair and more useful to rate the quality of data at the destination system.  
+
+However, prelimenary results:
+
 * UFIS (Estonia, Sweden). Very high IDMP compatibility; fully structured; SPOR codes; reference strength (and substance); manual submission (=> sporadic errors).
-* DB6.1. Basic IDMP compatibility, some technical import errors (will be fixed), end result dependant on source data quality.  
+* DB6.1. Basic IDMP compatibility, some technical import errors (will be fixed), end result dependant on source data quality.
 
 * Portugal. Very high IDMP compatiblity; fully structured; SPOR codes; manual/automatic (not sure).
 * Finland. Weak/medium IDMP compatibility; mostly structured; reference strength mostly present (no substance); SPOR and EDQM codes; automatic.
