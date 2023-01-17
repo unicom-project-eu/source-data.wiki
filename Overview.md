@@ -1,6 +1,6 @@
 
 # Data December 2022
-## Data sources:
+## Data sources
 **1) UFIS** (handmade xml in FHIR format, [UFIS](https://ufisbrowse20220824144527.azurewebsites.net/); [extracted data](https://github.com/unicom-project-eu/source-data/tree/main/ufis/extracted)):
 * Sweden (268 medicinal products; there should be some more xml-s in the NCA that were not uploaded to UFIS)
 * Estonia (34 medicinal products)
